@@ -1,6 +1,0 @@
-[submodule "student-performance-sql-tracker"]
-	path = student-performance-sql-tracker
-	url = https://github.com/deepak007679/student-performance-sql-tracker.git
-[submodule "sales-forecasting-retail-chain"]
-	path = sales-forecasting-retail-chain
-	url = https://github.com/deepak007679/sales-forecasting-retail-chain.git
